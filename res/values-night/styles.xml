@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#0F1117</color>
+    <color name="bg_card">#1A1D26</color>
+    <color name="bg_card_selected">#172554</color>
+    <color name="border_card">#2A2F3D</color>
+    <color name="border_selected">#60A5FA</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="accent">#3B82F6</color>
+    <color name="accent_text">#FFFFFF</color>
+    <color name="status_ok_bg">#14532D</color>
+    <color name="status_ok_text">#86EFAC</color>
+    <color name="status_warn_bg">#78350F</color>
+    <color name="status_warn_text">#FDE68A</color>
+    <color name="chip_bg">#272B36</color>
+    <color name="chip_text">#D1D5DB</color>
+
+    <style name="AppTheme" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/bg_page</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

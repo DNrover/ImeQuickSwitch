@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">输入法快切</string>
+    <string name="tile_label">切换输入法</string>
+    <string name="tile_need_permission">需先通过 ADB 授权</string>
+    <string name="tile_need_two">请至少选择2个输入法</string>
+</resources>
