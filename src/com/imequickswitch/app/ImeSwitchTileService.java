@@ -2,6 +2,7 @@ package com.imequickswitch.app;
 
 import android.app.PendingIntent;
 import android.content.Intent;
+import android.graphics.drawable.Icon;
 import android.os.Build;
 import android.service.quicksettings.Tile;
 import android.service.quicksettings.TileService;
@@ -61,6 +62,7 @@ public class ImeSwitchTileService extends TileService {
         boolean hasPerm = ImeManagerHelper.hasWriteSecureSettings(this);
         List<String> selected = ImeManagerHelper.getSelectedImeIds(this);
 
+        tile.setIcon(Icon.createWithResource(this, R.drawable.ic_qs_ime));
         tile.setLabel(getString(R.string.tile_label));
 
         if (!hasPerm) {

@@ -4,8 +4,20 @@
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
-    <!-- Clean monochrome keyboard icon for Quick Settings circular tile -->
+    <!-- Up arrow (left) & Down arrow (right) -->
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M20,5H4C2.9,5 2.01,5.9 2.01,7L2,17C2,18.1 2.9,19 4,19H20C21.1,19 22,18.1 22,17V7C22,5.9 21.1,5 20,5ZM20,17H4V7H20V17ZM11,8H13V10H11V8ZM11,11H13V13H11V11ZM8,8H10V10H8V8ZM8,11H10V13H8V11ZM5,11H7V13H5V11ZM5,8H7V10H5V8ZM8,14H16V16H8V14ZM14,11H16V13H14V11ZM14,8H16V10H14V8ZM17,11H19V13H17V11ZM17,8H19V10H17V8Z" />
+        android:pathData="M8.5,2.2 L5.3,5.8 H7.5 V9.5 H9.5 V5.8 H11.7 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14.5,2.2 H16.5 V5.9 H18.7 L15.5,9.5 L12.3,5.9 H14.5 Z" />
+    <!-- Keyboard frame -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M3.6,11 H20.4 C21.28,11 22,11.72 22,12.6 V19.9 C22,20.78 21.28,21.5 20.4,21.5 H3.6 C2.72,21.5 2,20.78 2,19.9 V12.6 C2,11.72 2.72,11 3.6,11 Z M3.6,12.6 H20.4 V19.9 H3.6 Z" />
+    <!-- Keyboard keys (row 1: 5 keys; row 2: side keys + spacebar) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5.1,13.7 H6.9 V15.5 H5.1 Z M8.1,13.7 H9.9 V15.5 H8.1 Z M11.1,13.7 H12.9 V15.5 H11.1 Z M14.1,13.7 H15.9 V15.5 H14.1 Z M17.1,13.7 H18.9 V15.5 H17.1 Z M5.1,16.9 H6.9 V18.7 H5.1 Z M8.1,16.9 H15.9 V18.7 H8.1 Z M17.1,16.9 H18.9 V18.7 H17.1 Z" />
 </vector>
